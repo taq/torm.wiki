@@ -8,3 +8,13 @@ Some methods, like `where`, returns `Collection` objects, which acts like **iter
         foreach($users as $user)
             var_dump($user);        
     ?>
+
+## Fluent collections
+
+With methods that returns `Collection`, we can use a fluent operation like this one:
+
+    <?php
+        $users = User::where(array("level"=>1)).limit(5).order("name desc");
+    ?>    
+
+The `order` clause overwrite the default one.
