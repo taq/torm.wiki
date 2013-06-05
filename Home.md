@@ -7,5 +7,6 @@ Please take a look on the other pages:
 3. [Validations](wiki/validations)
 4. [Collections](wiki/collections)
 5. [Relations](wiki/relations)
-6. [Log](wiki/log)
-7. [Testing TORM code](wiki/Testing-TORM-code)
+6. [Factories](wiki/factories)
+7. [Log](wiki/log)
+8. [Testing TORM code](wiki/Testing-TORM-code)
