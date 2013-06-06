@@ -6,3 +6,5 @@ Some validations are provided:
 * **Numericality**: `User::validates("id",array("numericality"=>true))`
 
 You can check for an valid object using `$user->isValid()`.
+
+For multiple validations on the same attribute, just add a `validates` line for each validation.
