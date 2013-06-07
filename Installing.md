@@ -1,6 +1,6 @@
 # How install and configure
 
-[Next: Models](wiki/models)
+[Next: Models](models)
 
 ## Includes
 
@@ -31,4 +31,4 @@ Like this:
         TORM\Connection::setDriver("sqlite");
     ?>
 
-[Next: Models](wiki/models)
+[Next: Models](models)
