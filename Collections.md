@@ -41,6 +41,14 @@ We can destroy all records in a collection using the method `destroy`:
         User::where(array("level"=>1))->destroy();
     ?>
 
+## Updating attributes
+
+We can update attributes in a collection using the method `updateAttributes`:
+
+    <?php
+        User::where(array("level"=>1))->updateAttributes(array("level"=>3));
+    ?>
+
 ## Fluent collections
 
 With methods that returns `Collection`, we can use a fluent operation like this one:
