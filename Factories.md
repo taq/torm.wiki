@@ -1,3 +1,4 @@
+[Previous: Relations](relations) - 
 [Next: Log](log)
 
 ## Using factories for testing
@@ -34,4 +35,5 @@ To create a new object and save a new record on the database specified by the co
 
     $user = TORM\Factory::create("user");
 
+[Previous: Relations](relations) - 
 [Next: Log](log)
