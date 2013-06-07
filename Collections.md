@@ -1,3 +1,4 @@
+[Previous: Validations](validations) - 
 [Next: Relations](relations)
 
 Some methods, like `where`, returns `Collection` objects, which acts like **iterators**, using the `next` method or, with PHP 5.4 and above, the `foreach` loop:
@@ -61,4 +62,5 @@ With methods that returns `Collection`, we can use a fluent operation like this 
 
 The `order` clause overwrite the default one.
 
+[Previous: Validations](validations) - 
 [Next: Relations](relations)
