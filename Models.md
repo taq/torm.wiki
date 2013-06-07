@@ -1,6 +1,6 @@
 ## Defining and including
 
-[Next: Validations](wiki/validations)
+[Next: Validations](validations)
 
 Define your models where you want like
 
@@ -31,4 +31,4 @@ Include them and use like
 * **setIgnoreCase(boolean)** - Process all columns as lower case. Defaults to `true`.
 * **updateAttributes(array)** - Update the attributes on a model and save it: `$user->updateAttributes(array("email"=>"iwishiwastaq@gmail.com","level"=>3))`
 
-[Next: Validations](wiki/validations)
+[Next: Validations](validations)
