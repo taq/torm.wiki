@@ -1,3 +1,5 @@
+[Previous: Log](log)
+
 ## PHPUnit
 
 Tests use [PHPUnit](http://phpunit.de/). Install it first.
@@ -7,3 +9,5 @@ Tests use [PHPUnit](http://phpunit.de/). Install it first.
 Go to the test directory and run:
 
     $ ./run
+
+[Previous: Log](log)
