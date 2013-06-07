@@ -1,3 +1,5 @@
+[Next: Factories](factories)
+
 ## Has many
 
 We can use `has many` this way:
@@ -29,3 +31,5 @@ We can use `belongsTo` this way:
     ?>
 
 The same rules as `hasMany` are working, for class "pluralization" (you know what I mean). On the case above, `Ticket` will search for the current `user_id` attribute on the `id` attribute on table `users`.
+
+[Next: Factories](factories)
