@@ -20,8 +20,8 @@ Methods that returns collections are:
 
 Some modifier methods can be used with methods that returns collections:
 
-* **limit** - Specify a maximum limit of records returned
-* **order** - Change the order of the records returned. Overwrite the default order.
+* **limit(integer)** - Specify a maximum limit of records returned
+* **order(string)** - Change the order of the records returned. Overwrite the default order.
 
 ## Aggregations
 
