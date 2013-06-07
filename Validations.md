@@ -1,3 +1,5 @@
+[Next: Collections](collections)
+
 Some validations are provided:
 
 * **Presence** (not empty): `User::validates("name" ,array("presence"=>true))`
@@ -8,3 +10,5 @@ Some validations are provided:
 You can check for an valid object using `$user->isValid()`.
 
 For multiple validations on the same attribute, just add a `validates` line for each validation.
+
+[Next: Collections](collections)
