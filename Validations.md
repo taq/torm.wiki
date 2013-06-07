@@ -1,3 +1,4 @@
+[Previous: Models](models) - 
 [Next: Collections](collections)
 
 Some validations are provided:
@@ -11,4 +12,5 @@ You can check for an valid object using `$user->isValid()`.
 
 For multiple validations on the same attribute, just add a `validates` line for each validation.
 
+[Previous: Models](models) - 
 [Next: Collections](collections)
