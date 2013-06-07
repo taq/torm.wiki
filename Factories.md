@@ -1,3 +1,5 @@
+[Next: Log](log)
+
 ## Using factories for testing
 
 ### Configuring
@@ -31,3 +33,5 @@ To build a new and not saved object, we can use
 To create a new object and save a new record on the database specified by the connection, we can use
 
     $user = TORM\Factory::create("user");
+
+[Next: Log](log)
