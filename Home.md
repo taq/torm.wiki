@@ -1,5 +1,7 @@
 Welcome to the TORM wiki!
 
+TORM is a simple PHP ORM heavily based on ActiveRecord. 
+
 Please take a look on the other pages:
 
 1. [Installing](wiki/installing)
