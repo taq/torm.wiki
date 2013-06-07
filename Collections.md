@@ -38,7 +38,7 @@ These methods makes some aggregations with the `all` and `where` methods:
 We can destroy all records in a collection using the method `destroy`:
 
     <?php
-        $users = User::where(array("level"=>1))->destroy();
+        User::where(array("level"=>1))->destroy();
     ?>
 
 ## Fluent collections
