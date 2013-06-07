@@ -9,6 +9,30 @@ Some methods, like `where`, returns `Collection` objects, which acts like **iter
             var_dump($user);        
     ?>
 
+## Getting collections
+
+Methods that returns collections are:
+
+* **all** - Returns all records
+* **where(<conditions>** - Returns all records with the specified conditions
+
+## Modifiers
+
+Some modifier methods can be used with methods that returns collections:
+
+* **limit** - Specify a maximum limit of records returned
+* **order** - Change the order of the records returned. Overwrite the default order.
+
+## Aggregations
+
+These methods makes some aggregations with the `all` and `where` methods:
+
+* **count()** - Return the count of all records, or the specified on conditions.
+* **sum(<column>)** - Return the sum of <column>.
+* **avg(<column>)** - Return the average of <column>.
+* **min(<column>)** - Return the minimum value of <column>.
+* **max(<column>)** - Return the maximum value of <column>.
+
 ## Fluent collections
 
 With methods that returns `Collection`, we can use a fluent operation like this one:
