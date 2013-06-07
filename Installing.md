@@ -1,5 +1,7 @@
 # How install and configure
 
+[Next: Models](wiki/models)
+
 ## Includes
 
 Just include the `torm.php` file. All the other files TORM needs to work are there.
@@ -28,3 +30,5 @@ Like this:
         TORM\Connection::setConnection($con);
         TORM\Connection::setDriver("sqlite");
     ?>
+
+[Next: Models](wiki/models)
