@@ -33,6 +33,14 @@ These methods makes some aggregations with the `all` and `where` methods:
 * **min(column)** - Return the minimum value of column.
 * **max(column)** - Return the maximum value of column.
 
+## Destroying collections
+
+We can destroy all records in a collection using the method `destroy`:
+
+    <?php
+        $users = User::where(array("level"=>1))->destroy();
+    ?>
+
 ## Fluent collections
 
 With methods that returns `Collection`, we can use a fluent operation like this one:
