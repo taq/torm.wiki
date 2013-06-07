@@ -1,3 +1,4 @@
+[Previous: Factories](factories) - 
 [Next: Testing TORM code](Testing-TORM-code)
 
 You can enable log messages with:
@@ -6,4 +7,5 @@ You can enable log messages with:
         TORM\Log::enable(true);
     ?>
 
+[Previous: Factories](factories) - 
 [Next: Testing TORM code](Testing-TORM-code)
