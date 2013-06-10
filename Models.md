@@ -32,5 +32,15 @@ Include them and use like
 * **setIgnoreCase(boolean)** - Process all columns as lower case. Defaults to `true`.
 * **updateAttributes(array)** - Update the attributes on a model and save it: `$user->updateAttributes(array("email"=>"iwishiwastaq@gmail.com","level"=>3))`
 
+## Primary keys values
+
+Primary keys values can be set using some behaviours of the `Driver`:
+
+* **PRIMARY_KEY_DELETE** - This will remove the primary key column from the `INSERT` clause, sending a `NULL` value. To make this works, your primary key column must be an  **auto-increment** column. This works right now for `MySQL` and `SQLite`.
+
+* **PRIMARY_KEY_SEQUENCE** - This will ask for the next value from a `SEQUENCE`. The sequence name will be the table model name appended with `_sequence`, for example, `users_sequence`. If the sequence does not exists, it will be created. This works right now for `Oracle`.
+
+* **Implementing a `getNewPKValue` method on the model** - If there is a `getNewPKValue` method on the model, it will be called to get the value of a new primary key. The method must be static.
+
 [Previous: Installing](installing) -
 [Next: Validations](validations)
