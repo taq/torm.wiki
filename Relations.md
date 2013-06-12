@@ -33,5 +33,16 @@ We can use `belongsTo` this way:
 
 The same rules as `hasMany` are working, for class "pluralization" (you know what I mean). On the case above, `Ticket` will search for the current `user_id` attribute on the `id` attribute on table `users`.
 
+# Has one
+
+We can use `hasOne` this way:
+
+    <?php
+        User::hasOne("account");
+        echo $user->account->number;
+    ?>
+
+The default behaviour is the `Account` table having a `user_id` attribute.
+
 [Previous: Collections](collections) - 
 [Next: Factories](factories)
