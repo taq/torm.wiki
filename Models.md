@@ -32,6 +32,16 @@ Include them and use like
 * **setIgnoreCase(boolean)** - Process all columns as lower case. Defaults to `true`.
 * **updateAttributes(array)** - Update the attributes on a model and save it: `$user->updateAttributes(array("email"=>"iwishiwastaq@gmail.com","level"=>3))`
 
+## Pluralization
+
+The pluralization rules must be set *before* any model definition. It is done by the `TORM\Inflection` class, where we can define rules to `SINGULAR`,`PLURAL` and `IRREGULAR`, like:
+
+    TORM\Inflections::push(TORM\Inflections::IRREGULAR,"person","people");
+    TORM\Inflections::push(TORM\Inflections::SINGULAR ,'/ao$/i',"oes"); // portuguese, 'acao' becomes 'acoes'
+    TORM\Inflections::push(TORM\Inflections::PLURAL   ,'/oes$/i',"ao"); // portuguese, 'acoes' becomes 'acao'
+
+Any other convertion is made appending an "s" to the end for plural and removing the "s" on the end for singular.
+
 ## Primary keys values
 
 Primary keys values can be set using some behaviours of the `Driver`:
