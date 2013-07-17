@@ -5,13 +5,16 @@
 
 Define your models where you want like
 
+```
     <?php
         class User extends TORM\Model {};
         User::setOrder("name");
     ?>
+```
 
 Include them and use like
 
+```
     <?php
         // this will search for user with id 1
         $user = User::find(1);
@@ -23,6 +26,7 @@ Include them and use like
         $user->level = 1
         $user->save();
     ?>
+```
 
 ## Models methods
 
@@ -36,9 +40,11 @@ Include them and use like
 
 The pluralization rules must be set *before* any model definition. It is done by the `TORM\Inflection` class, where we can define rules to `SINGULAR`,`PLURAL` and `IRREGULAR`, like:
 
+```
     TORM\Inflections::push(TORM\Inflections::IRREGULAR,"person","people");
     TORM\Inflections::push(TORM\Inflections::SINGULAR ,'/ao$/i',"oes"); // portuguese, 'acao' becomes 'acoes'
     TORM\Inflections::push(TORM\Inflections::PLURAL   ,'/oes$/i',"ao"); // portuguese, 'acoes' becomes 'acao'
+```
 
 Any other convertion is made appending an "s" to the end for plural and removing the "s" on the end for singular.
 
