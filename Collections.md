@@ -3,6 +3,7 @@
 
 Some methods, like `where`, returns `Collection` objects, which acts like **iterators**, using the `next` method or, with PHP 5.4 and above, the `foreach` loop:
 
+```
     <?php
         $users = User::where(array("level"=>1));
         var_dump($users->next();
@@ -11,6 +12,7 @@ Some methods, like `where`, returns `Collection` objects, which acts like **iter
         foreach($users as $user)
             var_dump($user);        
     ?>
+```
 
 ## Getting collections
 
@@ -40,25 +42,31 @@ These methods makes some aggregations with the `all` and `where` methods:
 
 We can destroy all records in a collection using the method `destroy`:
 
+```
     <?php
         User::where(array("level"=>1))->destroy();
     ?>
+```
 
 ## Updating attributes
 
 We can update attributes in a collection using the method `updateAttributes`:
 
+```
     <?php
         User::where(array("level"=>1))->updateAttributes(array("level"=>3));
     ?>
+```
 
 ## Fluent collections
 
 With methods that returns `Collection`, we can use a fluent operation like this one:
 
+```
     <?php
         $users = User::where(array("level"=>1)).limit(5).order("name desc");
     ?>    
+```
 
 The `order` clause overwrite the default one.
 
