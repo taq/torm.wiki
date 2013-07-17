@@ -26,9 +26,11 @@ We can use 3 environments to store our connections and drivers: **development**,
 
 Like this:
 
+```
     <?php
         TORM\Connection::setConnection($con);
         TORM\Connection::setDriver("sqlite");
     ?>
+```
 
 [Next: Models](models)
