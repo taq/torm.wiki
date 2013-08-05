@@ -1,5 +1,5 @@
 [Previous: Collections](collections) - 
-[Next: Factories](factories)
+[Next: Scopes](scopes)
 
 ## Has many
 
