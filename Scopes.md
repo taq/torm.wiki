@@ -26,3 +26,6 @@ echo "There are ".User::by_level(1)->count()," users on the first level");
 User::scope("by_level_and_date",function($args) { return "level=".$args[0]." and created_at<'".$args[1]." 23    :59:59'"; });
 echo "There are ".User::by_level_and_date(2,date("Y-m-d"))->count()." users on the second level, created before today";
 ```
+
+[Previous: Relations](relations) - 
+[Next: Factories](factories)
