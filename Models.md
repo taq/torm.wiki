@@ -58,7 +58,7 @@ Primary keys values can be set using some behaviours of the `Driver`:
 
 * **Implementing a `getNewPKValue` method on the model** - If there is a `getNewPKValue` method on the model, it will be called to get the value of a new primary key. The method must be static.
 
-# Callbacks
+## Callbacks
 
 We can use some callbacks with `save` and `destroy`. The *before* ones, if returning false, will invalidate the associated action, and the *after* ones will just be called after the action is executed.
 
