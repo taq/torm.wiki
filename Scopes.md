@@ -1,5 +1,5 @@
 [Previous: Relations](relations) - 
-[Next: Factories](factories)
+[Next: Pagination](pagination)
 
 # Scopes
 
@@ -33,4 +33,4 @@ echo "There are ".User::by_level_and_date(2,date("Y-m-d"))->count()." users on t
 ```
 
 [Previous: Relations](relations) - 
-[Next: Factories](factories)
+[Next: Pagination](pagination)
