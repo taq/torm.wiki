@@ -52,37 +52,5 @@ We can use `hasOne` this way:
 
 The default behaviour is the `Account` table having a `user_id` attribute.
 
-# Callbacks
-
-With relations, we can use some callbacks with `save` and `destroy`. The *before* ones, if returning false, will invalidate the associated action, and the *after* ones will just be called after the action is executed.
-
-1. **beforeSave(function)** (before `INSERT` and `UPDATE`) - Eval the function return and if it's true, the current object will be saved.
-2. **afterSave(function)** - Called after the object is saved.
-3. **beforeDestroy(function)** - Eval the function return and if it's true, the current object will be destroyed.
-4. **afterDestroy(function)** - Called after the object is destroyed.
-
-Example:
-
-```
-class User extends TORM\Model {
-   public function before_save() {
-      return true; // dummy return, should be a valid test
-   }
-   public function after_save() {
-      return true; // dummy return, should be a valid test
-   }
-   public function before_destroy() {
-      return true; // dummy return, should be a valid test
-   }
-   public function after_destroy() {
-      return true; // dummy return, should be a valid test
-   }
-}
-User::beforeSave("before_save");
-User::afterSave("after_save");
-User::beforeDestroy("before_destroy");
-User::afterDestroy("after_destroy");
-```
-
 [Previous: Collections](collections) - 
 [Next: Factories](factories)
