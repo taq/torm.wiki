@@ -89,6 +89,46 @@ User::afterSave("after_save");
 User::beforeDestroy("before_destroy");
 User::afterDestroy("after_destroy");
 ```
+## Dirty objects
+
+We can track changes on the object attributes using some methods as the described below:
+
+```
+$user = User.find(1);
+echo $user->name; // "Old Name"
+
+$user->name = "New Name";
+echo $user->name_changed; // true
+echo $user->name_was; // "Old Name"
+var_dump($user->name_change); // array("Old Name","New Name")
+var_dump($user->changed()); // array("name")
+var_dump($user->changes()); // array("name"=>array("Old Name","New Name"))
+```
+We have some "attributes" with prefixes like `&lt;attr&gt;_`:
+
+* **changed** - Returns true if the attribute changed
+* **was** - Returns the old value
+* **change** - Returns an array with the old and current values
+
+And the following methods:
+
+* **changed()** - Returns the changed attributes names as an array
+* **changes()** - Returns an indexed array with the attribute names as keys and the old and current values as the values
+
+The current values becomes the old values when the object is saved, so:
+
+```
+$user = User.find(1);
+echo $user->name; // "Old Name"
+
+$user->name = "New Name";
+echo $user->name_changed; // true
+$user->save();
+
+$user->name = "Another name";
+echo $user->name_changed; // true
+var_dump($user->name_change); // array("New Name","Another Name")
+```
 
 [Previous: Installing](installing) -
 [Next: Validations](validations)
