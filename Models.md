@@ -104,7 +104,7 @@ var_dump($user->name_change); // array("Old Name","New Name")
 var_dump($user->changed()); // array("name")
 var_dump($user->changes()); // array("name"=>array("Old Name","New Name"))
 ```
-We have some "attributes" with prefixes like `&lt;attr&gt;_`:
+We have some "attributes" with prefixes like `<attr>_`:
 
 * **changed** - Returns true if the attribute changed
 * **was** - Returns the old value
