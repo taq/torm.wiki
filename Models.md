@@ -66,6 +66,7 @@ We can use some callbacks with `save` and `destroy`. The *before* ones, if retur
 2. **afterSave(function)** - Called after the object is saved.
 3. **beforeDestroy(function)** - Eval the function return and if it's true, the current object will be destroyed.
 4. **afterDestroy(function)** - Called after the object is destroyed.
+5. **afterInitialize()** - Called after the object is initialized.
 
 Example:
 
@@ -82,6 +83,10 @@ class User extends TORM\Model {
    }
    public function after_destroy() {
       return true; // dummy return, should be a valid test
+   }
+
+   public function afterInitialize() {
+      $this->name = strtoupper($this->name);
    }
 }
 User::beforeSave("before_save");
