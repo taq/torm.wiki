@@ -30,7 +30,7 @@ Include them and use like
 
 ## Models methods
 
-* **setTableName(order)** - The default behaviour is use the name of the current class with a 's' on the end (there is an Inflection class for pluralization). Change to the table name you want.
+* **setTableName(name)** - The default behaviour is use the name of the current class with a 's' on the end (there is an Inflection class for pluralization). Change to the table name you want.
 * **setOrder(order)** - Default sort order.
 * **setPK(pk)** - Primary key column. Defaults to id.
 * **setIgnoreCase(boolean)** - Process all columns as lower case. Defaults to `true`.
