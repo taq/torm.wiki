@@ -6,7 +6,7 @@ Some methods, like `where`, returns `Collection` objects, which acts like **iter
 ```
     <?php
         $users = User::where(array("level"=>1));
-        var_dump($users->next();
+        var_dump($users->next());
 
         $users = User::where(array("level"=>1));
         foreach($users as $user)
