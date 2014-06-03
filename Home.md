@@ -8,7 +8,7 @@ Please take a look on the other pages:
 2. [Models](wiki/models)
 3. [Validations](wiki/validations)
 4. [Collections](wiki/collections)
-5. [Associations](wiki/relations)
+5. [Associations](wiki/associations)
 6. [Scopes](wiki/scopes)
 7. [Pagination](wiki/pagination)
 8. [Factories](wiki/factories)
