@@ -64,7 +64,7 @@ With methods that returns `Collection`, we can use a fluent operation like this 
 
 ```
     <?php
-        $users = User::where(array("level"=>1)).limit(5).order("name desc");
+        $users = User::where(array("level"=>1))->limit(5)->order("name desc");
     ?>    
 ```
 
