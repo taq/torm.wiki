@@ -2,9 +2,21 @@
 
 [Next: Models](models)
 
-## Includes
+## Using include
 
 Just include the `torm.php` file. All the other files TORM needs to work are there.
+
+## Using composer
+
+Change (or create, if needed) your [Composer](https://getcomposer.org/) file to include `TORM`:
+
+```
+{
+    "require": {
+        "taq/torm": ">=1.0.*"
+    }
+}
+```
 
 ## PDO
 
