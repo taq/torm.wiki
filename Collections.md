@@ -14,7 +14,7 @@ Some methods, like `where`, returns `Collection` objects, which acts like **iter
     ?>
 ```
 
-The conditions have be like the form above or on the following formats:
+The conditions can be like the form above or on the following formats:
 
 ```
 User::where(["level" => 1]);
