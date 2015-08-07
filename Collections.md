@@ -14,6 +14,16 @@ Some methods, like `where`, returns `Collection` objects, which acts like **iter
     ?>
 ```
 
+The conditions have be like the form above or on the following formats:
+
+```
+User::where(["level" => 1]);
+User::where(["level = ?", 1]);
+User::where("level=1");
+```
+
+The two first forms are more optimized, because the use of prepared statements. The string form will always create an statement to run.
+
 ## Getting collections
 
 Methods that returns collections are:
