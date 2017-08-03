@@ -13,9 +13,17 @@ Change (or create, if needed) your [Composer](https://getcomposer.org/) file to 
 ```
 {
     "require": {
-        "taq/torm": ">=1.0.*"
+        "taq/torm": ">=1.0"
     }
 }
+```
+Then you're ready to access all the TORM classes:
+
+```
+<?php                                                                                                                                                                                     
+require __DIR__ . '/vendor/autoload.php';                                                                                                                                                 
+var_dump(new TORM\Model());                                                                                                                                                               
+?>         
 ```
 
 ## PDO
