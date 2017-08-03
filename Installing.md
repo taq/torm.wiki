@@ -19,7 +19,7 @@ Change (or create, if needed) your [Composer](https://getcomposer.org/) file to 
 ```
 Then you're ready to access all the TORM classes:
 
-```
+```php
 <?php                                                                                                                                                                                     
 require __DIR__ . '/vendor/autoload.php';                                                                                                                                                 
 var_dump(new TORM\Model());                                                                                                                                                               
