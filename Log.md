@@ -9,5 +9,13 @@ You can enable log messages with:
     ?>
 ```
 
+To enable log to a file:
+
+```
+    <?php
+        TORM\Log::file("/tmp/torm.log");
+    ?>
+```
+
 [Previous: Factories](factories) - 
 [Next: Testing TORM code](Testing-TORM-code)
